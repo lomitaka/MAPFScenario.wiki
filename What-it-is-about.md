@@ -9,7 +9,7 @@ Robots starts from their start position, can move only by edges that connects no
 Task is to find the best possible solution. For example we can optimize makespan ie. total time needed to perform move, or smallest amount of robot moves and so on. 
  
 
-# Environment
+## Environment
 Program core is written in java 8. For window layout is used library JavaFX. 
 Project involves solving optimization task with constraint programming. 
 Solver programming is done in language Picat. 
